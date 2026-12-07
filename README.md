@@ -1,4 +1,4 @@
-# Olá, eu sou o Marcos 👋
+# Olá, me chamo Marcos
 
 Estudante de **Tecnologias da Informação e Comunicação na UFSC**, em Araranguá (SC), com conclusão prevista para 2027. Sou **técnico em Informática pelo IFC-CAS**.
 
