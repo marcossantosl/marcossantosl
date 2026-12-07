@@ -38,4 +38,4 @@ Trabalho com **automação de processos**: robôs RPA que rodam em ambiente real
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| [**Plataforma multiagente para planos de negócio**](https://github.com/marcossantosl/plataforma-multiagente-n8n-plano-de-negoc
+| [**Plataforma multiagente para planos de negócio**]([https://github.com/marcossantosl/plataforma-multiagente-n8n-plano-de-negoc](https://github.com/marcossantosl/plataforma-multiagente-n8n-plano-de-negocios)
